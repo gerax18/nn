@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Datos pesados y modelos guardados
+datos/
+*.csv
+*.npy
+*.npz
+*.pkl
+*.h5
+*.pt
+*.pth
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Variables de entorno
+.env
+
+# Editores / Sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
